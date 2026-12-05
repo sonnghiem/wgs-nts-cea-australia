@@ -1,0 +1,8 @@
+"Scenario","Net_cost_AUD","Net_cost_per_illness","Net_cost_per_DALY","Net_cost_per_QALY","P_saves_money"
+"Base case: WGS alongside serotyping, typing charged to isolates sequenced","-579,000 [-4,078,000; 995,000]","Saves money on average","Saves money on average","Saves money on average","61%"
+"Conservative costing: typing charged to all estimated illnesses","3,923,000 [778,000; 9,474,000]","490","8,800","29,900","1%"
+"Alternative unit costs (Ford et al.)","-389,000 [-3,899,000; 1,163,000]","Saves money on average","Saves money on average","Saves money on average","53%"
+"Smaller effect: 7.9% (two-way fixed effects)","68,000 [-2,315,000; 1,232,000]","10","200","800","36%"
+"Half the observed effect: 5.8%","441,000 [-1,259,000; 1,380,000]","110","2,000","6,700","19%"
+"After transition: WGS replaces serotyping","-1,172,000 [-4,701,000; 403,000]","Saves money on average","Saves money on average","Saves money on average","86%"
+"After transition, conservative costing","1,350,000 [-1,533,000; 4,915,000]","170","3,000","10,300","15%"

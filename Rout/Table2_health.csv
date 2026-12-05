@@ -1,0 +1,4 @@
+"Effect","Illnesses_averted","Hospitalisations_or_ED_averted","Deaths_averted","DALYs_averted","QALYs_gained"
+"Observed effect: 11.6% (base case)","8,051 [2,716; 18,722]","1,099 [367; 2,602]","10.2 [3.4; 23.7]","446 [129; 1,118]","131 [43; 314]"
+"Smaller effect: 7.9% (two-way fixed effects)","5,478 [1,866; 12,603]","748 [249; 1,764]","6.9 [2.3; 16.1]","304 [88; 779]","89 [29; 210]"
+"Half the observed effect: 5.8%","4,007 [1,342; 9,178]","547 [179; 1,256]","5.1 [1.6; 11.7]","222 [63; 563]","65 [21; 151]"
